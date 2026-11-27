@@ -1,0 +1,318 @@
+* 
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(42, 54, 23);
+}
+body
+{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+}
+header
+{
+    height: 80px;
+    width: 100%;
+    background-color:bisque;
+    display: flex;
+    justify-content: space-between;
+    position:fixed;
+    z-index:20;
+}
+h1
+{
+    font-size: 40px;
+    padding: 10px;
+    color: rgb(53, 67, 28);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+ul{
+    display: flex;
+    gap: 60px;
+    font-size: 25px;
+    font-weight: 900;
+    list-style-type: none;
+    padding: 16px;
+}
+#home
+{
+    height: 90vh;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+}
+video
+{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+    object-fit: none;
+    padding: 80px;
+}
+#about
+{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+.poster
+{
+    height: 450px;
+    width: 450px;
+    background: bisque;
+    border-radius: 20px;
+    
+}
+.info
+{
+    height: 450px;
+    width: 450px;
+    background-color: bisque;
+    border-radius: 20px;
+}
+img
+{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.poster:hover
+{
+    box-shadow: 0 0 25px bisque;
+}
+.info:hover
+{
+    box-shadow: 0 0 25px bisque;
+}
+h2
+{
+    text-align: center;
+    font-size: 30px;
+    padding: 15px;
+}
+p
+{
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+#cast
+{
+    height: 700px;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.actor
+{
+    height: 400px;
+    width: 400px;
+    background-color: bisque;
+    border-radius: 20px;
+    text-align: center;
+}
+.pics
+{
+    height: 60%;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+    position: relative;
+    
+}
+.bp
+{
+    position:absolute;
+    left:0;
+    opacity: 0;
+}
+.pics:hover .bp
+{
+    opacity: 1;
+    transition: 1s;
+}
+button{
+    height: 50px;
+    width: 40%;
+    font-size: 15px;
+    border:double;
+    border-radius: 20px;
+    color:darkolivegreen;
+    background-color: lightyellow;  
+    
+}
+
+#songs
+{
+    height: 700px;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    gap: 90px;
+}
+
+.song
+{
+    height: 450px;
+    width: 350px;
+    background-color: bisque;
+    border-radius: 20px;
+    text-align: center;
+}
+.songsimage
+{
+    height: 92%;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+    position: relative;
+}
+audio{
+    height: 10%;
+    width: 50%;
+    background-color: bisque;
+    border: double;
+    border-radius: 50px;
+    padding:1%;
+}
+
+#edits
+{
+    height: 90vh;
+    width: 100%;
+    background-color: rgb(42, 54, 23);
+}
+
+#castt
+{
+    height: 200px;
+    width: 100%;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    padding: 1px;
+    
+}
+
+.socialhandles
+{
+    height: 30px;
+    width: 30px;
+    border-radius: 20px;
+    font-size: medium;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+}
+
+#favourite-role {
+  min-height: 620px;
+  width: 100%;
+  background-color: rgb(42, 54, 23);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.role-orbit {
+  --radius: 185px;
+  --pic-size: 95px;
+  position: relative;
+  width: 480px;
+  height: 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.role-center {
+  position: relative;
+  z-index: 2;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  background-color: bisque;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  box-shadow: 0 0 25px rgba(255, 228, 196, 0.25);
+}
+
+.role-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: rgb(53, 67, 28);
+}
+
+#favourite-role .role-center h2 {
+  padding: 4px 0 0;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+#favourite-role .role-center .role-sub {
+  padding: 2px 0 0;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.role-pic {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--pic-size);
+  height: var(--pic-size);
+  margin-top: calc(var(--pic-size) / -2);
+  margin-left: calc(var(--pic-size) / -2);
+  transform:
+    rotate(var(--deg))
+    translate(var(--radius))
+    rotate(calc(-1 * var(--deg)));
+  transition: transform 0.3s ease;
+}
+
+.role-pic img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  border: 3px solid bisque;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.role-pic:hover {
+  z-index: 4;
+  transform:
+    rotate(var(--deg))
+    translate(var(--radius))
+    rotate(calc(-1 * var(--deg)))
+    scale(1.35);
+}
+
+
+
+
+
+
+
+
